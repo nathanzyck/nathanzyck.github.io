@@ -1,0 +1,1 @@
+Privacy policy. This app is used only by its owner. It can read and write only the files it creates in the owner's Google Drive (the drive.file permission). It collects no other data and shares nothing with anyone.
